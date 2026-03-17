@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "150470336365",
+    "project_id": "inventry-4c636",
+    "storage_bucket": "inventry-4c636.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:150470336365:android:6ddd0388c96d04638bc464",
+        "android_client_info": {
+          "package_name": "com.example.inventry"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJ3TLz0iptQNGNZeLl7mag_M2CF6G45O0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:150470336365:android:61477b686aaf738b8bc464",
+        "android_client_info": {
+          "package_name": "com.example.noti"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJ3TLz0iptQNGNZeLl7mag_M2CF6G45O0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:150470336365:android:ba43d4adf596443b8bc464",
+        "android_client_info": {
+          "package_name": "com.example.smart_waste"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJ3TLz0iptQNGNZeLl7mag_M2CF6G45O0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
